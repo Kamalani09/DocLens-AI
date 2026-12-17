@@ -1,0 +1,14 @@
+__pycache__/
+.venv/
+.deps/
+.env*
+.streamlit/secrets.toml
+*.sqlite*
+models/
+.vercel/
+*.tmp
+*.pyc
+*.pdf
+!sample.pdf
+!DocLens-V3-Guide.pdf
+!docs/guide.pdf

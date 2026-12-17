@@ -1,0 +1,41 @@
+mode,question,gold,page,answer,exact,source,recall3,seconds
+Structured,What was East in April?,125,1,"125 (page 1, Table)",1,1,1,0.606
+Structured,What was East in May?,162,1,"162 (page 1, Table)",1,1,1,0.578
+Structured,What was East in June?,141,1,"141 (page 1, Table)",1,1,1,0.603
+Structured,What was West in April?,204,1,"204 (page 1, Table)",1,1,1,0.738
+Structured,What was West in May?,187,1,"187 (page 1, Table)",1,1,1,0.63
+Structured,What was West in June?,250,1,"250 (page 1, Table)",1,1,1,0.661
+Structured,What was North in April?,318,1,"318 (page 1, Table)",1,1,1,0.567
+Structured,What was North in May?,305,1,"305 (page 1, Table)",1,1,1,0.579
+Structured,What was North in June?,287,1,"287 (page 1, Table)",1,1,1,0.632
+Structured,What was South in April?,405,1,"405 (page 1, Table)",1,1,1,0.584
+Structured,What was South in May?,390,1,"390 (page 1, Table)",1,1,1,0.556
+Structured,What was South in June?,413,1,"413 (page 1, Table)",1,1,1,0.576
+Structured,How many units for Alpha?,129,2,"129 (page 2, Figure)",1,1,1,0.682
+Structured,How many units for Bravo?,247,2,"247 (page 2, Figure)",1,1,1,0.622
+Structured,How many units for Cedar?,362,2,"362 (page 2, Figure)",1,1,1,0.625
+Structured,How many units for Delta?,178,2,"178 (page 2, Figure)",1,1,1,0.614
+Structured,How many units for Elm?,324,2,"324 (page 2, Figure)",1,1,1,0.551
+Structured,How many units for Fox?,281,2,"281 (page 2, Figure)",1,1,1,0.618
+Structured,How many units for Grove?,193,2,"193 (page 2, Figure)",1,1,1,0.826
+Structured,How many units for Harbor?,416,2,"416 (page 2, Figure)",1,1,1,0.84
+Plain,What was East in April?,125,1,No unique labelled value. Check evidence or enable local vision.,0,0,1,0.792
+Plain,What was East in May?,162,1,No unique labelled value. Check evidence or enable local vision.,0,0,1,0.908
+Plain,What was East in June?,141,1,No unique labelled value. Check evidence or enable local vision.,0,0,1,0.862
+Plain,What was West in April?,204,1,No unique labelled value. Check evidence or enable local vision.,0,0,1,0.901
+Plain,What was West in May?,187,1,No unique labelled value. Check evidence or enable local vision.,0,0,1,0.662
+Plain,What was West in June?,250,1,No unique labelled value. Check evidence or enable local vision.,0,0,1,0.958
+Plain,What was North in April?,318,1,No unique labelled value. Check evidence or enable local vision.,0,0,1,1.155
+Plain,What was North in May?,305,1,No unique labelled value. Check evidence or enable local vision.,0,0,1,1.915
+Plain,What was North in June?,287,1,No unique labelled value. Check evidence or enable local vision.,0,0,1,2.168
+Plain,What was South in April?,405,1,No unique labelled value. Check evidence or enable local vision.,0,0,1,1.559
+Plain,What was South in May?,390,1,No unique labelled value. Check evidence or enable local vision.,0,0,1,0.692
+Plain,What was South in June?,413,1,No unique labelled value. Check evidence or enable local vision.,0,0,1,0.671
+Plain,How many units for Alpha?,129,2,No unique labelled value. Check evidence or enable local vision.,0,0,1,0.816
+Plain,How many units for Bravo?,247,2,No unique labelled value. Check evidence or enable local vision.,0,0,1,0.682
+Plain,How many units for Cedar?,362,2,No unique labelled value. Check evidence or enable local vision.,0,0,1,1.272
+Plain,How many units for Delta?,178,2,No unique labelled value. Check evidence or enable local vision.,0,0,1,1.996
+Plain,How many units for Elm?,324,2,No unique labelled value. Check evidence or enable local vision.,0,0,1,2.517
+Plain,How many units for Fox?,281,2,No unique labelled value. Check evidence or enable local vision.,0,0,1,2.427
+Plain,How many units for Grove?,193,2,No unique labelled value. Check evidence or enable local vision.,0,0,1,2.421
+Plain,How many units for Harbor?,416,2,No unique labelled value. Check evidence or enable local vision.,0,0,1,1.901

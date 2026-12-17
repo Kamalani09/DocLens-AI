@@ -1,0 +1,13 @@
+question,expected,expected_page,answer,source,correct,correct_source,seconds,route
+How long do staff have to file a travel expense claim?,21 days,1,Employees must submit reimbursement claims within 21 days of returning.,1,True,True,13.649,Local evidence selection
+Who authorizes overseas trips?,finance director,1,The finance director approves international travel.,1,True,True,6.205,Local evidence selection
+When can I get a sleeping berth on the train?,four hours,1,Rail journeys longer than four hours qualify for a sleeper berth.,1,True,True,6.092,Local evidence selection
+How much time do buyers have to send goods back?,45 days,2,Merchandise may be returned within 45 days of delivery.,2,True,True,9.711,Local evidence selection
+What proof of purchase do I need for a refund?,receipt,2,A receipt is required for refunds.,2,True,True,9.372,Local evidence selection
+Which day is the repair shop shut?,sundays,2,The repair centre is closed on Sundays.,2,True,True,8.242,Local evidence selection
+When are replacements shipped?,wednesdays,3,Replacement shipments depart on Wednesdays.,3,True,True,8.859,Local evidence selection
+How many bottles fit in one box?,18 bottles,3,Each carton holds 18 bottles.,3,True,True,8.294,Local evidence selection
+What is the smallest order I can place?,36 bottles,3,The minimum order is 36 bottles.,3,True,True,5.918,Local evidence selection
+What is the maximum hotel allowance?,,,I could not verify an answer in this document.,,True,,5.61,Insufficient evidence
+Who manages the repair centre?,,,I could not verify an answer in this document.,,True,,5.609,Insufficient evidence
+How much does shipping cost?,,,I could not verify an answer in this document.,,True,,5.7,Insufficient evidence

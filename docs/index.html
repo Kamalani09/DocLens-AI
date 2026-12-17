@@ -1,0 +1,37 @@
+﻿<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DocLens AI • Explore a shipment report</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#112f40;background:#f4f6f5;font:16px/1.55 system-ui}main,header{max-width:1160px;margin:auto;padding:20px 32px}header,nav,.line{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}header{border-bottom:1px solid #ccd7d5}b{font-size:22px;letter-spacing:-1px}a{color:#00685f;font-weight:600;text-underline-offset:4px}h1{font-size:clamp(32px,5vw,56px);letter-spacing:-.055em;line-height:1.1;margin:16px 0}h2{font-size:20px;margin:0}small{color:#526975;font-size:14px}.tag{color:#007569;letter-spacing:2px;font-size:12px;font-weight:bold}section{display:grid;grid-template-columns: .93fr 1.07fr;gap:22px;margin:32px 0}article{padding:26px;background:white;border-radius:18px;border:1px solid #d7e2df}button,input{font:inherit;padding:11px 14px;border:1px solid #c5d5d1;border-radius:10px;background:white;color:inherit}button{cursor:pointer;font-size:14px;font-weight:600}button:hover{background:#e4f5f0}input{width:100%;margin:10px 0}button[type=submit]{background:#00685f;color:white;width:100%;font-size:16px}nav{justify-content:flex-start;gap:6px;margin:18px 0}nav button{padding:6px 10px}#result{background:#102f40;color:white;border-radius:12px;padding:18px}#result small{color:#bdece4}strong{display:block;font-size:29px}img{max-height:395px;width:100%;object-fit:contain;margin:18px 0}details{padding:16px 0;border-top:1px solid #ccd7d5}summary{font-weight:650;cursor:pointer}p{max-width:800px}footer{padding:20px 0} @media(max-width:800px){section{grid-template-columns:1fr}main,header{padding:18px}article{padding:18px}}
+</style>
+<header><b>◩ DocLens AI</b><a href="sample.pdf">Open sample PDF ↗</a></header>
+<main><div class="tag">INTERACTIVE SAMPLE &nbsp; / &nbsp; NORTHWIND</div>
+<h1>Find a number. Check its source.</h1>
+<p>Explore a three-page shipment report. Ask about a region and month, a dispatch location, or the inventory count.</p>
+<section><article><form><label for="q"><b>Ask the report</b></label><input id="q" maxlength="160" value="What was West in June?" required><button type="submit">Find answer ↗</button></form>
+<nav><button data-q="What was West in June?">West in June</button><button data-q="How many units for Harbor?">Harbor</button><button data-q="Inventory count">Inventory</button></nav>
+<div id="result" aria-live="polite"></div>
+<p><small>Sample mode uses local keyword matching over extracted cells and OCR labels. Your question stays in this browser. The full Python app adds uploads, semantic ranking and optional local AI.</small></p></article>
+<article><div class="line"><h2 id="title"></h2><a id="page">View page ↗</a></div><img id="evidence" alt=""><small id="caption"></small></article></section>
+<details><summary>How does the text-only baseline compare?</summary><p>On 20 numeric questions about this sample, structured extraction and OCR matched 20 values. Plain text lookup matched 0. The chart is embedded as an image and the plain text loses table relationships. These results apply to this fixture.</p><a href="results.csv">Download all 40 recorded answers</a></details>
+<details><summary>How does the desktop version work?</summary><p>PyMuPDF reads the pages. Tesseract extracts printed labels. Direct lookups handle supported cells. BGE and BM25 rank passages for other questions, then a cross-encoder scores candidates. Gemma can select supporting evidence.</p><a href="guide.pdf">Read the engineering guide</a></details>
+<footer><small>DocLens AI V3 &nbsp; · &nbsp; Synthetic data only</small></footer></main>
+<script src="facts.js"></script>
+<script>
+const $=id=>document.getElementById(id)
+function ask(){
+const tokens=new Set($('q').value.toLowerCase().match(/[a-z0-9]+/g)||[])
+const rows=facts.filter(r=>r.keys.every(k=>tokens.has(k)))
+const hit=rows.length===1 && !['total','average','difference','highest','lowest','except','not','all','sum','percent','compare','combined','more','less'].some(k=>tokens.has(k)) && ![...tokens].some(k=>/\d/.test(k)) ? rows[0]:null
+const page=hit?hit.page:1
+$('title').textContent=['Shipment table','Dispatch chart','Inventory scan'][page-1]
+$('page').href='sample.pdf#page='+page
+$('evidence').src=page+'.png'
+$('evidence').alt=$('title').textContent+' on page '+page
+$('result').innerHTML=hit?'<small>PAGE '+page+' / '+$('title').textContent.toUpperCase()+'</small><strong>'+hit.value+' units</strong>'+hit.label:'<strong>No single match</strong>Try a region and month, one chart label, or inventory.'
+$('caption').textContent=hit?'Check '+hit.label+' in the original excerpt above.':'Sample page 1 shown for reference.'
+}
+document.querySelector('form').onsubmit=e=>{e.preventDefault();ask()}
+document.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{$('q').value=b.dataset.q;ask()})
+ask()
+</script></html>

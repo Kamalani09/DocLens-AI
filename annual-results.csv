@@ -1,0 +1,41 @@
+mode,question,expected,actual,page,original_page,returned_page,kind,exact,correct_page,recall3,seconds
+Structured,What was Cost of revenues in 2024?,146306,"146,306",1,58,1.0,Table,1,1,1,0.041
+Structured,What was Research and development in 2023?,45427,"45,427",1,58,1.0,Table,1,1,1,0.026
+Structured,What was Sales and marketing in 2022?,26567,"26,567",1,58,1.0,Table,1,1,1,0.024
+Structured,What was General and administrative in 2024?,14188,"14,188",1,58,1.0,Table,1,1,1,0.028
+Structured,What was Income from operations in 2023?,84293,"84,293",1,58,1.0,Table,1,1,1,0.026
+Structured,What was Income before income taxes in 2024?,119815,"119,815",1,58,1.0,Table,1,1,1,0.024
+Structured,What was Provision for income taxes in 2022?,11356,"11,356",1,58,1.0,Table,1,1,1,0.026
+Structured,What was Net income in 2024?,100118,"100,118",1,58,1.0,Table,1,1,1,0.026
+Structured,What was Net income in 2023?,73795,"73,795",1,58,1.0,Table,1,1,1,0.03
+Structured,What was Research and development in 2024?,49326,"49,326",1,58,1.0,Table,1,1,1,0.032
+Structured,What was Google Search & other in 2022?,162450,"162,450",2,70,2.0,Table,1,1,1,0.024
+Structured,What was YouTube ads in 2024?,36147,"36,147",2,70,2.0,Table,1,1,1,0.024
+Structured,What was Google Network in 2023?,31312,"31,312",2,70,2.0,Table,1,1,1,0.024
+Structured,What was Google advertising in 2024?,264590,"264,590",2,70,2.0,Table,1,1,1,0.025
+Structured,What was Google Cloud in 2024?,43229,"43,229",2,70,2.0,Table,1,1,1,0.023
+Structured,What was Google Cloud in 2022?,26280,"26,280",2,70,2.0,Table,1,1,1,0.024
+Structured,What was Other Bets in 2023?,1527,"1,527",2,70,2.0,Table,1,1,1,0.026
+Structured,What was YouTube ads in 2022?,29243,"29,243",2,70,2.0,Table,1,1,1,0.029
+Structured,"What was Google subscriptions, platforms, and devices in 2024?",40340,"40,340",2,70,2.0,Table,1,1,1,0.025
+Structured,What was Google Network in 2022?,32780,"32,780",2,70,2.0,Table,1,1,1,0.023
+Plain,What was Cost of revenues in 2024?,146306,,1,58,,,0,0,1,0.025
+Plain,What was Research and development in 2023?,45427,,1,58,,,0,0,1,0.024
+Plain,What was Sales and marketing in 2022?,26567,,1,58,,,0,0,1,0.024
+Plain,What was General and administrative in 2024?,14188,,1,58,,,0,0,1,0.023
+Plain,What was Income from operations in 2023?,84293,,1,58,,,0,0,1,0.027
+Plain,What was Income before income taxes in 2024?,119815,,1,58,,,0,0,1,0.031
+Plain,What was Provision for income taxes in 2022?,11356,,1,58,,,0,0,1,0.029
+Plain,What was Net income in 2024?,100118,,1,58,,,0,0,1,0.03
+Plain,What was Net income in 2023?,73795,,1,58,,,0,0,1,0.023
+Plain,What was Research and development in 2024?,49326,,1,58,,,0,0,1,0.025
+Plain,What was Google Search & other in 2022?,162450,,2,70,,,0,0,1,0.023
+Plain,What was YouTube ads in 2024?,36147,,2,70,,,0,0,1,0.024
+Plain,What was Google Network in 2023?,31312,,2,70,,,0,0,1,0.102
+Plain,What was Google advertising in 2024?,264590,,2,70,,,0,0,1,0.029
+Plain,What was Google Cloud in 2024?,43229,,2,70,,,0,0,1,0.034
+Plain,What was Google Cloud in 2022?,26280,,2,70,,,0,0,1,0.029
+Plain,What was Other Bets in 2023?,1527,,2,70,,,0,0,1,0.032
+Plain,What was YouTube ads in 2022?,29243,,2,70,,,0,0,1,0.028
+Plain,"What was Google subscriptions, platforms, and devices in 2024?",40340,,2,70,,,0,0,1,0.027
+Plain,What was Google Network in 2022?,32780,,2,70,,,0,0,1,0.03

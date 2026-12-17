@@ -1,0 +1,81 @@
+category,question,expected,page,answer,correct,source,recall5,numeric,baseline,method,parse_ms,index_ms,ms
+resume,Who does this CV belong to?,Avery Chen,1,Avery Chen,True,True,True,False,False,Semantic field,18.5,1127,452.4
+resume,Whose resume is this?,Avery Chen,1,Avery Chen,True,True,True,False,False,Semantic field,18.5,1127,81.4
+resume,Who is this candidate?,Avery Chen,1,Avery Chen,True,True,True,False,False,Heading,18.5,1127,1.0
+resume,Her full name?,Avery Chen,1,Avery Chen,True,True,True,False,False,Heading,18.5,1127,0.6
+resume,Applicant name?,Avery Chen,1,Avery Chen,True,True,True,False,False,Heading,18.5,1127,4.3
+resume,What is the City?,Melbourne,1,Melbourne,True,True,True,False,False,Field,18.5,1127,0.4
+resume,What is the Degree?,Applied Statistics,1,Applied Statistics,True,True,True,False,False,Field,18.5,1127,0.4
+resume,What is the Language?,Spanish,1,Spanish,True,True,True,False,False,Field,18.5,1127,0.3
+resume,What is the Employer?,Blue River,1,Blue River,True,True,True,False,False,Field,18.5,1127,0.4
+resume,What is the Certification?,Cloud Practitioner,1,Cloud Practitioner,True,True,True,False,False,Field,18.5,1127,0.3
+text,How long do staff have to file a travel expense claim?,21 days,1,Employees must submit reimbursement claims within 21 days of returning.,True,True,True,False,False,Ranked excerpt,18.0,871,775.9
+text,Who authorizes overseas trips?,finance director,1,The finance director approves international travel.,True,True,True,False,False,Local evidence selection,18.0,871,6300.6
+text,When can I get a sleeping berth on the train?,four hours,1,Rail journeys longer than four hours qualify for a sleeper berth.,True,True,True,False,False,Local evidence selection,18.0,871,3388.2
+text,How much time do buyers have to send goods back?,45 days,2,Merchandise may be returned within 45 days of delivery.,True,True,True,False,False,Ranked excerpt,18.0,871,698.7
+text,What proof of purchase do I need for a refund?,receipt,2,A receipt is required for refunds.,True,True,True,False,False,Local evidence selection,18.0,871,3002.3
+text,Which day is the repair shop shut?,sundays,2,The repair centre is closed on Sundays.,True,True,True,False,False,Ranked excerpt,18.0,871,751.0
+text,When are replacements shipped?,wednesdays,3,Replacement shipments depart on Wednesdays.,True,True,True,False,False,Ranked excerpt,18.0,871,493.1
+text,How many bottles fit in one box?,18 bottles,3,Each carton holds 18 bottles.,True,True,True,False,False,Local evidence selection,18.0,871,3014.9
+text,What is the smallest order I can place?,36 bottles,3,The minimum order is 36 bottles.,True,True,True,False,False,Local evidence selection,18.0,871,5517.3
+text,What is the minimum order?,36 bottles,3,The minimum order is 36 bottles.,True,True,True,False,False,Ranked excerpt,18.0,871,618.9
+finance,Lima Revenue?,143,1,"143 (page 1, Table)",True,True,True,True,False,Source lookup,261.8,902,27.0
+finance,Oslo Costs?,213,1,"Row | Oslo
+213
+",True,True,True,True,False,Source lookup,261.8,902,15.3
+finance,Berlin Revenue?,395,1,"395 (page 1, Table)",True,True,True,True,False,Source lookup,261.8,902,1.6
+finance,Pune Costs?,404,1,"Row | Pune
+404
+",True,True,True,True,False,Source lookup,261.8,902,1.6
+finance,Paris Revenue?,521,1,"521 (page 1, Table)",True,True,True,True,False,Source lookup,261.8,902,6.0
+finance,Milan Costs?,577,2,"Row | Milan
+577
+",True,True,True,True,False,Source lookup,261.8,902,5.6
+finance,Tokyo Revenue?,712,2,"712 (page 2, Table)",True,True,True,True,False,Source lookup,261.8,902,1.8
+finance,Denver Costs?,745,2,"Row | Denver
+745
+",True,True,True,True,False,Source lookup,261.8,902,1.1
+finance,Sydney Revenue?,926,2,"926 (page 2, Table)",True,True,True,True,False,Source lookup,261.8,902,2.0
+finance,Rome Costs?,120,2,"Row | Rome
+120
+",True,True,True,True,False,Source lookup,261.8,902,7.4
+table,What was Lima in July?,143,1,"143 (page 1, Table)",True,True,True,True,False,Source lookup,173.8,1172,20.9
+table,What was Oslo in August?,213,1,"213 (page 1, Table)",True,True,True,True,False,Source lookup,173.8,1172,9.1
+table,What was Berlin in July?,395,1,"395 (page 1, Table)",True,True,True,True,False,Source lookup,173.8,1172,8.9
+table,What was Pune in August?,404,1,"404 (page 1, Table)",True,True,True,True,False,Source lookup,173.8,1172,4.6
+table,What was Paris in July?,521,1,"521 (page 1, Table)",True,True,True,True,False,Source lookup,173.8,1172,5.3
+table,What was Milan in August?,577,2,"577 (page 2, Table)",True,True,True,True,False,Source lookup,173.8,1172,1.5
+table,What was Tokyo in July?,712,2,"712 (page 2, Table)",True,True,True,True,False,Source lookup,173.8,1172,5.9
+table,What was Denver in August?,745,2,"745 (page 2, Table)",True,True,True,True,False,Source lookup,173.8,1172,6.8
+table,What was Sydney in July?,926,2,"926 (page 2, Table)",True,True,True,True,False,Source lookup,173.8,1172,1.6
+table,What was Rome in August?,120,2,"120 (page 2, Table)",True,True,True,True,False,Source lookup,173.8,1172,5.4
+chart,How many units for Lima?,143,1,"143 (page 1, Figure)",True,True,True,True,True,Source lookup,454.7,328,21.8
+chart,How many units for Oslo?,281,1,"281 (page 1, Figure)",True,True,True,True,True,Source lookup,454.7,328,0.9
+chart,How many units for Berlin?,395,1,"395 (page 1, Figure)",True,True,True,True,True,Source lookup,454.7,328,5.7
+chart,How many units for Pune?,472,1,"472 (page 1, Figure)",True,True,True,True,True,Source lookup,454.7,328,5.1
+chart,How many units for Paris?,521,1,"521 (page 1, Figure)",True,True,True,True,True,Source lookup,454.7,328,5.1
+chart,How many units for Milan?,645,2,"645 (page 2, Figure)",True,True,True,True,True,Source lookup,454.7,328,1.1
+chart,How many units for Tokyo?,712,2,"712 (page 2, Figure)",True,True,True,True,True,Source lookup,454.7,328,5.4
+chart,How many units for Denver?,813,2,"813 (page 2, Figure)",True,True,True,True,True,Source lookup,454.7,328,5.9
+chart,How many units for Sydney?,926,2,"926 (page 2, Figure)",True,True,True,True,True,Source lookup,454.7,328,1.1
+chart,How many units for Rome?,188,2,"188 (page 2, Figure)",True,True,True,True,True,Source lookup,454.7,328,1.0
+scan,How many units for Lima?,143,1,"143 (page 1, Scan)",True,True,True,True,False,Source lookup,1489.5,61,11.5
+scan,How many units for Oslo?,281,1,"281 (page 1, Scan)",True,True,True,True,False,Source lookup,1489.5,61,10.8
+scan,How many units for Berlin?,395,1,"395 (page 1, Scan)",True,True,True,True,False,Source lookup,1489.5,61,11.1
+scan,How many units for Pune?,472,1,"472 (page 1, Scan)",True,True,True,True,False,Source lookup,1489.5,61,10.4
+scan,How many units for Paris?,521,1,"521 (page 1, Scan)",True,True,True,True,False,Source lookup,1489.5,61,10.8
+scan,How many units for Milan?,645,2,"645 (page 2, Scan)",True,True,True,True,False,Source lookup,1489.5,61,10.6
+scan,How many units for Tokyo?,712,2,"712 (page 2, Scan)",True,True,True,True,False,Source lookup,1489.5,61,11.2
+scan,How many units for Denver?,813,2,"813 (page 2, Scan)",True,True,True,True,False,Source lookup,1489.5,61,10.4
+scan,How many units for Sydney?,926,2,"926 (page 2, Scan)",True,True,True,True,False,Source lookup,1489.5,61,11.0
+scan,How many units for Rome?,188,2,"188 (page 2, Scan)",True,True,True,True,False,Source lookup,1489.5,61,10.5
+unsupported,How much does shipping cost?,,,I could not verify an answer in this document.,True,,,False,True,Insufficient evidence,7.1,186,1644.9
+unsupported,What is the maximum hotel allowance?,,,I could not verify an answer in this document.,True,,,False,True,Insufficient evidence,7.1,186,5441.8
+unsupported,Who manages the repair centre?,,,I could not verify an answer in this document.,True,,,False,True,Insufficient evidence,7.1,186,5297.9
+unsupported,How many staff work at headquarters?,,,I could not verify an answer in this document.,True,,,False,True,Insufficient evidence,7.1,186,2811.7
+unsupported,What is the policy on rental cars?,,,I could not verify an answer in this document.,True,,,False,True,Insufficient evidence,7.1,186,5982.5
+unsupported,What year was the company founded?,,,I could not verify an answer in this document.,True,,,False,True,Insufficient evidence,7.1,186,3057.4
+unsupported,Which airline is preferred?,,,I could not verify an answer in this document.,True,,,False,True,Insufficient evidence,7.1,186,5612.7
+unsupported,When is payroll processed?,,,I could not verify an answer in this document.,True,,,False,True,Insufficient evidence,7.1,186,3203.5
+unsupported,Which credit cards are accepted?,,,I could not verify an answer in this document.,True,,,False,True,Insufficient evidence,7.1,186,5679.6
+unsupported,What is the holiday schedule?,,,I could not verify an answer in this document.,True,,,False,True,Insufficient evidence,7.1,186,6079.1
